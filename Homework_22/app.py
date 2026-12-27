@@ -21,7 +21,7 @@ for line in file:
             continue
 
     # чтобы 100%  убрать только время а не случайные строки где погут быть ":"        
-    if len(line) > 8 and line[1] == ":" and line[4] == ":":
+    if len(line) > 8  and line[1] == ":" and line[4] == ":" or line[0] == "[":
         continue
 
     if new_line and not new_line.endswith(" "):
