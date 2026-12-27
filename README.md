@@ -1,22 +1,30 @@
 # py-homework
 
-Домашние задания по Python.
+Домашние задания по Python. Каждое задание находится в отдельной ветке.
 
-## HW22 — Сделать из субтитров нормальный текст
+## Ветки с заданиями
 
-Скрипт `Homework_22/app.py` читает субтитры в формате SBV (`Homework_22/captions.sbv`),
-удаляет таймкоды и пустые строки, объединяет реплики в связный текст и переносит строки
-по словам. Результат сохраняется в `Homework_22/new_text.txt`.
+- [`hw22`](https://github.com/AnatoliyVM/py-homework/tree/hw22) — Сделать из субтитров нормальный текст
 
-### Запуск
+## Как добавить новое домашнее задание
 
 ```bash
-cd Homework_22
-python3 app.py
+# перейти на чистую основу и создать ветку задания
+git checkout main
+git checkout -b hw23
+
+# добавить файлы решения в папку Homework_23
+mkdir Homework_23
+# ... скопировать туда файлы ...
+
+# закоммитить и отправить в GitHub
+git add Homework_23 README.md
+git commit -m "HW23: название задания"
+git push -u origin hw23
 ```
 
-### Файлы
+После отправки решение доступно по ссылке:
 
-- `Homework_22/app.py` — решение;
-- `Homework_22/captions.sbv` — исходные субтитры;
-- `Homework_22/new_text.txt` — полученный текст.
+```
+https://github.com/AnatoliyVM/py-homework/tree/hw23
+```
