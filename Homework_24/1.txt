@@ -1,0 +1,4 @@
+Текст для записи in file в
+разных encodings а также
+different byte order маркировкой xD))))).
+Этот файл был в utf-32-le
